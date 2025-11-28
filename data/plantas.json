@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "nombre": "albahaca",
+    "categoria": "hierbas",
+    "tipo": "exterior",
+    "imagen": "albahaca.jpg",
+    "descripcion": "Hierba aromática ideal para cocina. Necesita buena luz y riegos regulares.",
+    "link": "https://youtu.be/rQ1WDLo6h2o?si=qDZFI_eX9bNBS2-h",
+    "eliminado": false
+  },
+  {
+    "id": 2,
+    "nombre": "glicina",
+    "categoria": "arboles",
+    "tipo": "exterior",
+    "imagen": "glicina.jpg",
+    "descripcion": "Enredadera con flores colgantes. Prefiere pleno sol y suelos drenados.",
+    "link": "https://youtu.be/1LLdLY6364c?si=YOX295yoq5QS33SC",
+    "eliminado": false
+  },
+  {
+    "id": 3,
+    "nombre": "begonia",
+    "categoria": "flores",
+    "tipo": "interior",
+    "imagen": "begonia.jpg",
+    "descripcion": "Planta de interior que prefiere humedad y luz indirecta.",
+    "link": "https://youtu.be/X0jXxEybhNw?si=bzWLbc8fj2BvrswZ",
+    "eliminado": false
+  },
+  {
+    "id": 4,
+    "nombre": "croton",
+    "categoria": "interior decorativa",
+    "tipo": "interior",
+    "imagen": "croton.jpg",
+    "descripcion": "Follaje colorido. Requiere luz brillante y riego moderado.",
+    "link": "https://youtu.be/j2m41SPLntI?si=xOCoOkdI3w3PyK1e",
+    "eliminado": false
+  },
+  {
+    "id": 5,
+    "nombre": "gladiolos",
+    "categoria": "flores",
+    "tipo": "exterior",
+    "imagen": "gladiolos.jpg",
+    "descripcion": "Flores altas y llamativas. Necesitan sol pleno y riegos frecuentes.",
+    "link": "https://youtu.be/QXTs4mYUauk?si=JRp2d2zp6jMH8Sor",
+    "eliminado": false
+  },
+  {
+    "id": 6,
+    "nombre": "sedumBurrito",
+    "categoria": "suculentas",
+    "tipo": "interior",
+    "imagen": "sedumBurrito.jpg",
+    "descripcion": "Suculenta resistente y colgante. Necesita muy poco riego.",
+    "link": "https://youtu.be/62ZDw6mVKU8?si=Af5m57umpje2hjnj",
+    "eliminado": false
+  },
+  {
+    "id": 7,
+    "nombre": "arbolDeJade",
+    "categoria": "suculentas",
+    "tipo": "interior",
+    "imagen": "arbolDeJade.jpg",
+    "descripcion": "Suculenta tipo arbusto muy resistente. Requiere luz brillante y riegos escasos.",
+    "link": "https://youtu.be/UTJRijN2Yso?si=TzuVWKpdWa8vkZzs",
+    "eliminado": false
+  },
+  {
+    "id": 8,
+    "nombre": "helecho",
+    "categoria": "interior decorativa",
+    "tipo": "interior",
+    "imagen": "helecho.jpg",
+    "descripcion": "Planta frondosa de interior. Necesita humedad alta y luz indirecta.",
+    "link": "https://youtu.be/Bg3VFI6iFug?si=YGq6DoPbHejJQQY4",
+    "eliminado": false
+  },
+  {
+    "id": 9,
+    "nombre": "jacaranda",
+    "categoria": "arboles",
+    "tipo": "exterior",
+    "imagen": "jacaranda.jpg",
+    "descripcion": "Árbol ornamental conocido por sus flores lilas. Requiere sol pleno.",
+    "link": "https://youtu.be/BMgRR-l4lB0?si=n1Y89cBqFhQlKqRn",
+    "eliminado": false
+  },
+  {
+    "id": 10,
+    "nombre": "petunias",
+    "categoria": "flores",
+    "tipo": "exterior",
+    "imagen": "petunias.jpg",
+    "descripcion": "Flores coloridas ideales para macetas. Necesitan sol y riegos frecuentes.",
+    "link": "https://youtu.be/vzT6UeYg7Z0?si=qEOcy1u4qjSk7NO3",
+    "eliminado": false
+  },
+  {
+    "id": 11,
+    "nombre": "plumbago",
+    "categoria": "flores",
+    "tipo": "exterior",
+    "imagen": "plumba.jpg",
+    "descripcion": "Arbusto con flores celestes. Prefiere pleno sol y riego moderado.",
+    "link": "https://youtu.be/3XtCfO1uIw4?si=YEcb46gmgmIOUh8u",
+    "eliminado": false
+  },
+  {
+    "id": 12,
+    "nombre": "romero",
+    "categoria": "hierbas",
+    "tipo": "exterior",
+    "imagen": "romero.jpg",
+    "descripcion": "Hierba aromática muy resistente. Tolera sequías y pleno sol.",
+    "link": "https://youtu.be/6bQPBXFf0zc?si=4SrJyy1Tmft8daH-",
+    "eliminado": false
+  },
+  {
+    "id": 13,
+    "nombre": "sansevierias",
+    "categoria": "interior decorativa",
+    "tipo": "interior",
+    "imagen": "sansevierias.jpg",
+    "descripcion": "Muy resistente y purificadora del aire. Tolera poca luz y poco riego.",
+    "link": "https://youtu.be/nH8ChIanMNE?si=VAHnFgrfsVNjsfdL",
+    "eliminado": false
+  },
+  {
+    "id": 14,
+    "nombre": "sauceLloron",
+    "categoria": "arboles",
+    "tipo": "exterior",
+    "imagen": "sauceLloron.jpg",
+    "descripcion": "Árbol ornamental de gran porte. Requiere humedad y sol.",
+    "link": "https://youtu.be/VA3FOYCbPDA?si=VvUwSxYUe5zQwBSo",
+    "eliminado": false
+  },
+  {
+    "id": 15,
+    "nombre": "tomillo",
+    "categoria": "hierbas",
+    "tipo": "exterior",
+    "imagen": "tomillo.jpg",
+    "descripcion": "Hierba aromática resistente a la sequía. Requiere buen drenaje.",
+    "link": "https://youtu.be/oXNw8rPx9Og?si=Ta95UfBIdjhhj9va",
+    "eliminado": false
+  }
+]

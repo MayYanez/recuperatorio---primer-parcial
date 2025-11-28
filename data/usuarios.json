@@ -1,0 +1,35 @@
+[
+  {
+    "nombre": "admin",
+    "email": "admin@prueba",
+    "password": "Contrasena1234",
+    "passwordConfirm": "Contrasena1234",
+    "foto": "https://picsum.photos/200",
+    "descripcion": "Cuenta de administrador",
+    "rol": "admin",
+    "miJardin": [],
+    "eliminado": false
+  },
+  {
+    "nombre": "Mayra",
+    "email": "may@prueba",
+    "password": "Contrasena1234",
+    "passwordConfirm": "Contrasena1234",
+    "foto": "https://picsum.photos/200",
+    "descripcion": "Amante de las plantas de interior. Crea su propio jardín con especies resistentes.",
+    "rol": "comun",
+    "miJardin": [],
+    "eliminado": false
+  },
+  {
+    "nombre": "Agos",
+    "email": "agos@prueba",
+    "password": "Contrasena1234",
+    "passwordConfirm": "Contrasena1234",
+    "foto": "https://picsum.photos/201",
+    "descripcion": "Usuario que disfruta cuidar suculentas y cactus.",
+    "rol": "comun",
+    "miJardin": [],
+    "eliminado": false
+  }
+]
